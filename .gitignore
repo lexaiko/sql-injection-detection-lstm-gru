@@ -1,0 +1,60 @@
+# .gitignore untuk SQL Injection Detection Project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+#paper
+paper/
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Data files (jangan upload dataset besar ke git)
+data/raw/*.csv
+data/processed/*.npy
+data/processed/*.pkl
+
+# Model files (file model terlalu besar untuk git)
+saved_models/*.h5
+saved_models/*.keras
+
+# Results (opsional, bisa di-commit jika ingin share hasil)
+# results/*.json
+# results/*.txt
+# results/figures/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+temp/

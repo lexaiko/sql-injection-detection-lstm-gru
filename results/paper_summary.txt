@@ -1,0 +1,48 @@
+======================================================================
+HASIL DAN DISKUSI - STUDI KOMPARATIF LSTM VS GRU
+Deteksi SQL Injection dengan Character-Level Analysis
+======================================================================
+
+1. PERFORMA KLASIFIKASI
+----------------------------------------------------------------------
+
+Tabel 1. Hasil Evaluasi Model pada Test Set
+
+Metrik               LSTM            GRU             Selisih        
+----------------------------------------------------------------------
+Accuracy             0.9968          0.9971          0.0003         
+Precision            0.9974          0.9987          0.0013         
+Recall               0.9938          0.9934          -0.0004        
+F1 Score             0.9956          0.9960          0.0004         
+Roc Auc              0.9989          0.9993          0.0004         
+
+
+2. EFISIENSI KOMPUTASI
+----------------------------------------------------------------------
+
+Tabel 2. Perbandingan Waktu Prediksi
+
+Metrik                              LSTM            GRU            
+----------------------------------------------------------------------
+Total Prediction Time (s)           9.9474          7.3394         
+Avg Time per Sample (ms)            1.6086          1.1868         
+
+
+3. DISKUSI
+----------------------------------------------------------------------
+
+Model GRU menunjukkan akurasi lebih tinggi sebesar 0.03% dibandingkan model lainnya.
+
+Dari segi efisiensi waktu, model GRU 1.36x lebih cepat dalam melakukan prediksi. Hal ini sesuai dengan teori bahwa GRU memiliki struktur gate yang lebih sederhana (2 gates) dibandingkan LSTM (3 gates), sehingga komputasi lebih efisien.
+
+4. IMPLIKASI PRAKTIS
+----------------------------------------------------------------------
+
+Berdasarkan hasil evaluasi:
+
+- Model GRU lebih direkomendasikan untuk implementasi real-time karena memiliki keseimbangan optimal antara akurasi dan kecepatan.
+
+- Pendekatan character-level analysis terbukti efektif dalam mendeteksi SQL Injection dengan menangkap pola karakter yang mencurigakan.
+
+- Kedua model deep learning (LSTM dan GRU) mengungguli metode tradisional dalam menangani variasi serangan SQL Injection.
+
